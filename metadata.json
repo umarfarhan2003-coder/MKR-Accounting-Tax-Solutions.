@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MKR ACCOUNTING & TAX SOLUTIONS",
+  "description": "Official professional tax assistant and compliance dashboard for MKR Accounting & Tax Solutions, Pakistan.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
